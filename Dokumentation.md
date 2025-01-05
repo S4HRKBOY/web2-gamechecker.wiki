@@ -30,3 +30,4 @@ Menschen jeder Altersklasse, die gerne Videospiele spielen und den Überblick be
 | Zakaria Bettahar | <ul><li>Account</li><li>Admin</li></ul> | <ul><li>Registrierung</li><li>Login</li><li>Profil</li><li>Profil bearbeiten</li><ul> 
 | Mareike Chudaska | <ul><li>Game</li></ul> | <ul><li>Detailseite</li><li>Spiel einpflegen/ bearbeiten</li></ul> |
 
+
