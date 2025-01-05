@@ -29,3 +29,34 @@ Menschen jeder Altersklasse, die gerne Videospiele spielen und den Überblick be
 | David Czekalla | <ul><li>Suchfunktionalitäten</li><li>Rezensionen</li><ul> | <ul><li>Startseite</li></ul> |
 | Zakaria Bettahar | <ul><li>Account</li><li>Admin</li></ul> | <ul><li>Registrierung</li><li>Login</li><li>Profil</li><li>Profil bearbeiten</li><ul> 
 | Mareike Chudaska | <ul><li>Game</li></ul> | <ul><li>Detailseite</li><li>Spiel einpflegen/ bearbeiten</li></ul> |
+
+
+***
+
+## Funktionale Anforderungen
+| Bezeichner | Name der Anforderung | Kurzbeschreibung | Priorität | Akteure/Rollen |
+| ------ | ------ | ------ | ----- | ------ |
+| A1 | Registrierung | Ein Besucher der Seite soll ein eigenes Nutzerkonto anlegen können | hoch | User | 
+| A2 | Login | Ein registrierter Nutzer/Redakteur soll sich einloggen können | hoch | User/Admin | 
+| A3 | Profil bearbeiten | Ein registrierter und eingelogger Nutzer soll seine Nutzerdaten bearbeiten können | mittel | User/Admin | 
+| A4 | Profil löschen | Ein registrierter und eingeloggter Nutzer soll sein Nutzerkonto löschen können | mittel | User/Admin | 
+| A5 | Profilseite | Es soll eine Seite existieren, welche die Profilinformationen anzeigen kann. Diese soll die in Anforderungen A5.1 - A5.4 aufgelisteten Funktionen erfüllen | hoch | Webapp |
+| A5.1 | Profilinformationen | Ein Nutzer soll seine Accountinformationen einsehen können | hoch | User/Admin |
+| A5.2 | Merkliste | Ein Nutzer soll seine Merkliste betrachten können | hoch | User/Admin |
+| A5.3 | Spiel von Profil entfernen | Ein Nutzer soll in der Profilseite die Spiele von seiner Liste entfernen können | mittel | User/Admin | 
+| A5.4 | Spiele auf der Merkliste genauer betrachten | Nutzer sollen durch klicken auf ein Spiel in der Merkliste die Detailseite betrachten können | niedrig | User/Admin | 
+| B1 |Übersicht  |Ein Nutzer soll eine Übersicht über alle vorhandenen Spiele erhalten. Diese befinden sich auf der Starteite/ Homeseite. Die Einträge enthalten nicht alle Informationen zu den Spielen, sondern bieten lediglich eine Übersicht. | hoch |Webapp | 
+| B2 | Detailseite erreichen | Ein Nutzer soll durch klicken auf ein Spiel in der Startseite die Detailseite eines Spiels erreichen können | hoch | User/Admin |
+| B3 | Suche | Ein Nutzer soll auf der Startseite die Spiele nach bestimmten Kriterien durchsuchen können (z.B. Genre, Platform, Titel) | mittel | User/Admin |
+| C1 | Detailseite | Zu jedem Spiel soll eine Detailseite existieren, die den Nutzern eine Übersicht über ein bestimmtes Spiel geben soll. Zusätzlich enthält die Detailseite die Reviews von Nutzern zu dem Spiel. | hoch | Webapp | 
+| C2 | Spielinformationen | Nutzer können auf der Detailseite alle eingepflegten Inforamtionen zu einem Spiel einsehen können | hoch | User/Admin |
+| C3 | Spiel zu Merkzettel hinzufügen | Nutzer sollen auf der Detailseite direkt ein Spiel zu ihrer Merkliste hinzufügen können, wenn dieses noch nicht hinzugefügt wurde. | hoch | User/Admin |
+| C4 | Spiel von Merkzettel entfernen | Nutzer sollen auf der Detailseite ein Spiel von der Merkliste entfernen können, wenn sich dieses darauf befindet | mittel | User/Admin |
+| D1 | Review hinterlassen | Nutzer sollen auf der Detailseite eine Rezension zu einem Spiel hinterlassen können. Diese Rezension enthält eine kurze Überschrift, einen Rezensionstext und eine Bewertung von 1-10. Redakteure können keine Rezension hinterlassen. | mittel | User | 
+| D2 | Review bearbeiten | Wenn ein User eine Rezension zu einem Spiel hinterlassen hat, soll dieser diese bearbeiten können | mittel | User | 
+| D3 | Review löschen | Ein User soll seine Rezension zu einem Spiel löschen können | mittel | User |
+| E5 | Spiel bearbeiten | Redakteure sollen auf der Detailseite einen Button klicken können, um so ein Spiel bearbeiten zu können | mittel | Admin |
+
+
+Es wird ersichtlich, dass im Rahmen dieses Projekts hauptsächlich zwei Rollen existieren, die des Nutzers und die des Redakteurs. Nutzer und Redakteure können viele gleiche Funktionen ausführen, die hauptsächlichen Unterschiede sind, dass Redakteure für die Pflege der Spiele verantwortlich sind und diese einpflegen, bearbeiten und löschen können. Nutzer können dies nicht, jedoch können sie Rezensionen zu Spielen hinterlassen, diese bearbeiten oder löschen. 
+
