@@ -30,7 +30,7 @@ Menschen jeder Altersklasse, die gerne Videospiele spielen und den Überblick be
 | Zakaria Bettahar | <ul><li>Account</li><li>Admin</li></ul> | <ul><li>Registrierung</li><li>Login</li><li>Profil</li><li>Profil bearbeiten</li><ul> 
 | Mareike Chudaska | <ul><li>Game</li></ul> | <ul><li>Detailseite</li><li>Spiel einpflegen/ bearbeiten</li></ul> |
 
-[Nach Oben](#start)
+[Nach oben](#start)
 ***
 
 ## Funktionale Anforderungen
@@ -62,14 +62,14 @@ Menschen jeder Altersklasse, die gerne Videospiele spielen und den Überblick be
 
 Es wird ersichtlich, dass im Rahmen dieses Projekts hauptsächlich zwei Rollen existieren, die des Nutzers und die des Redakteurs. Nutzer und Redakteure können viele gleiche Funktionen ausführen, die hauptsächlichen Unterschiede sind, dass Redakteure für die Pflege der Spiele verantwortlich sind und diese einpflegen, bearbeiten und löschen können. Nutzer können dies nicht, jedoch können sie Rezensionen zu Spielen hinterlassen, diese bearbeiten oder löschen. 
 
-[Nach Oben](#start)
+[Nach oben](#start)
 ***
 
 ## Fachmodell UML-Diagramm 
 
 //TODO 
 
-[Nach Oben](#start)
+[Nach oben](#start)
 ***
 ## Oberflächenkonzept
 
@@ -77,4 +77,4 @@ Es wird ersichtlich, dass im Rahmen dieses Projekts hauptsächlich zwei Rollen e
 
 // TODO Bessere Auflösung
 
-[Nach Oben](#start)
+[Nach oben](#start)
