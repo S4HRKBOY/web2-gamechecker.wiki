@@ -62,3 +62,16 @@ Menschen jeder Altersklasse, die gerne Videospiele spielen und den Überblick be
 
 Es wird ersichtlich, dass im Rahmen dieses Projekts hauptsächlich zwei Rollen existieren, die des Nutzers und die des Redakteurs. Nutzer und Redakteure können viele gleiche Funktionen ausführen, die hauptsächlichen Unterschiede sind, dass Redakteure für die Pflege der Spiele verantwortlich sind und diese einpflegen, bearbeiten und löschen können. Nutzer können dies nicht, jedoch können sie Rezensionen zu Spielen hinterlassen, diese bearbeiten oder löschen. 
 
+***
+
+## Fachmodell UML-Diagramm 
+
+//TODO 
+
+
+***
+## Oberflächenkonzept
+
+![Advanced Webengineering - Rahmen 1](https://github.com/user-attachments/assets/d86c0b58-17a9-4fb8-ad73-7bcebd029d06)
+
+// TODO Bessere Auflösung
