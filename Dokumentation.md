@@ -68,9 +68,9 @@ Es wird ersichtlich, dass im Rahmen dieses Projekts hauptsächlich zwei Rollen e
 ***
 
 ## Fachmodell UML-Diagramm 
-![Game-Tracker Fachmodell](https://github.com/user-attachments/assets/934e11ba-74b7-4351-a123-e451ba1e143a)
+![Game-Tracker Fachmodell](https://github.com/user-attachments/assets/5072df7d-828e-466d-a65b-4e856fbd86d7)
 
-Die hauptsächlichen Entities der Anwendung sind Account, Game und Review. Ein Account kann mehrere Games abspeichern. Ein Game wiederum kann von mehreren Accounts abgespeichert werden. FÜr ein Game können mehrere Reviews geschrieben werden, die jeweils von einem Account erzeugt werden. Account und Games können unabhängig voneinander existieren, eine Review dagegen wird gelöscht, sobald der zugehörige Account oder das Game gelöscht wird. Die Beziehnungen sind unidirektional aufgebaut. So kennt ein Game seine Reviews, die Reviews deren Account und die Accounts ihre gespeicherten Games. Die Rolle eines Accounts als Redakteur wird über ein boolean flag publisher gesetzt.
+Die hauptsächlichen Entities der Anwendung sind **Account**, **Game** und **Review**. Ein **Account** kann mehrere **Games** abspeichern. Ein **Game** wiederum kann von mehreren **Accounts** abgespeichert werden. FÜr ein **Game** können mehrere **Reviews** geschrieben werden, die jeweils von einem **Account** erzeugt werden. **Account** und **Games** können unabhängig voneinander existieren, eine **Review** dagegen wird gelöscht, sobald der zugehörige **Account** oder das **Game** gelöscht wird. Die Beziehnungen sind unidirektional aufgebaut. So kennt ein **Game** seine **Reviews**, die **Reviews** deren **Account** und die **Accounts** ihre gespeicherten **Games**. Die Rolle eines **Accounts** als _Redakteur_ wird über ein boolean flag `publisher `gesetzt.
 
 [Nach oben](#start)
 ***
