@@ -68,8 +68,8 @@ Es wird ersichtlich, dass im Rahmen dieses Projekts hauptsächlich zwei Rollen e
 ***
 
 ## Fachmodell UML-Diagramm 
+![Game-Tracker Fachmodell](https://github.com/user-attachments/assets/934e11ba-74b7-4351-a123-e451ba1e143a)
 
-//TODO 
 
 [Nach oben](#start)
 ***
