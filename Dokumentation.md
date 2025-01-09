@@ -37,6 +37,7 @@ Menschen jeder Altersklasse, die gerne Videospiele spielen und den Überblick be
 | Bezeichner | Name der Anforderung | Kurzbeschreibung | Priorität | Akteure/Rollen |
 | ------ | ------ | ------ | ----- | ------ |
 | A1 | Registrierung | Ein Besucher der Seite soll ein eigenes Nutzerkonto anlegen können | hoch | Nutzer | 
+| A2 | Login | Ein registrierter Anwender soll sich einloggen können | hoch | Nutzer/Redakteur |
 | A3 | Logout | Ein eingeloggter Anwender soll sich ausloggen können | hoch | Nutzer/Redakteur | 
 | A4 | Profil bearbeiten | Ein Anwender soll seine Nutzerdaten bearbeiten können | mittel | Nutzer/Redakteur | 
 | A5 | Profil löschen | Ein Anwender soll sein Nutzerkonto löschen können | mittel | Nutzer/Redakteur | 
