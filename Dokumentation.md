@@ -56,11 +56,11 @@ Menschen jeder Altersklasse, die gerne Videospiele spielen und den Überblick be
 | D1 | Detailseite | Zu jedem Spiel soll eine Detailseite existieren, die den Anwender eine Übersicht über ein bestimmtes Spiel geben soll. Zusätzlich enthält die Detailseite die Reviews von Nutzern zu dem Spiel. | hoch | Nutzer/Redakteur | 
 | D2 | Spielinformationen | Anwender können auf der Detailseite alle eingepflegten Informationen zu einem Spiel einsehen können | hoch | Nutzer/Redakteur |
 | D3 | Spiel zu Merkzettel hinzufügen | Nutzer sollen auf der Detailseite direkt ein Spiel zu ihrer Merkliste hinzufügen können, wenn dieses noch nicht hinzugefügt wurde. | hoch | Nutzer/Redakteur |
-| D4 | Spiel von Merkzettel entfernen | Anwender sollen auf der Detailseite ein Spiel von der Merkliste entfernen können, wenn sich dieses darauf befindet | mittel | Nutzer/Redakteur |
-| E1 | Review hinterlassen | Nutzer sollen auf der Detailseite eine Rezension zu einem Spiel hinterlassen können. Diese Rezension enthält eine kurze Überschrift, einen Rezensionstext und eine Bewertung von 1-10. Redakteure können keine Rezension hinterlassen. | mittel | Nutzer | 
+| D4 | Spiel von Merkzettel entfernen | Anwender sollen von der Detailseite aus ein Spiel von der Merkliste entfernen können, wenn sich dieses darauf befindet | mittel | Nutzer/Redakteur |
+| E1 | Review hinterlassen | Nutzer sollen auf der Detailseite eine Rezension zu einem Spiel hinterlassen können. Diese Rezension enthält eine kurze Überschrift, einen Rezensionstext und eine Bewertung von 1-10. Redakteure können keine Rezension hinterlassen. | hoch | Nutzer | 
 | E2 | Review bearbeiten | Wenn ein Nutzer eine Rezension zu einem Spiel hinterlassen hat, soll dieser diese bearbeiten können | mittel | Nutzer | 
 | E3 | Review löschen | Ein Nutzer soll seine Rezension zu einem Spiel löschen können | mittel | Nutzer |
-| F3 | Redakteurrechte zuweisen | Ein Admin soll über eine Schnittstelle den Redakteur-Status eines Accounts ändern können | mittel | Admin |
+| F3 | Redakteurrechte zuweisen | Ein Admin soll über eine Schnittstelle den Redakteur-Status eines Accounts ändern können | hoch | Admin |
 
 Es wird ersichtlich, dass im Rahmen dieses Projekts hauptsächlich zwei Rollen existieren, die des Nutzers und die des Redakteurs. Nutzer und Redakteure können viele gleiche Funktionen ausführen, die hauptsächlichen Unterschiede sind, dass Redakteure für die Pflege der Spiele verantwortlich sind und diese einpflegen, bearbeiten und löschen können. Nutzer können dies nicht, jedoch können sie Rezensionen zu Spielen hinterlassen, diese bearbeiten oder löschen. Eine Oberfläche für einen Admin existiert nicht direkt, jedoch existiert ein REST-und GraphQL-Endpunkt, mit dem ein Admin den Redakteur-Status eines Users setzen kann.
 
@@ -70,7 +70,7 @@ Es wird ersichtlich, dass im Rahmen dieses Projekts hauptsächlich zwei Rollen e
 ## Fachmodell UML-Diagramm 
 ![Game-Tracker Fachmodell](https://github.com/user-attachments/assets/6d7c7e05-66d2-411f-8ff2-8284f2b7f496)
 
-Die hauptsächlichen Entities der Anwendung sind **Account**, **Game** und **Review**. Ein **Account** kann mehrere **Games** abspeichern. Ein **Game** wiederum kann von mehreren **Accounts** abgespeichert werden. FÜr ein **Game** können mehrere **Reviews** geschrieben werden, die jeweils von einem **Account** erzeugt werden. **Account** und **Games** können unabhängig voneinander existieren, eine **Review** dagegen wird gelöscht, sobald der zugehörige **Account** oder das **Game** gelöscht wird. Die Beziehnungen sind unidirektional aufgebaut. So kennt ein **Game** seine **Reviews**, die **Reviews** deren **Account** und die **Accounts** ihre gespeicherten **Games**. Die Rolle eines **Accounts** als _Redakteur_ wird über ein boolean flag `publisher `gesetzt.
+Die hauptsächlichen Entities der Anwendung sind **Account**, **Game** und **Review**. Ein **Account** kann mehrere **Games** abspeichern. Ein **Game** wiederum kann von mehreren **Accounts** abgespeichert werden. FÜr ein **Game** können mehrere **Reviews** geschrieben werden, die jeweils von einem **Account** erzeugt werden. **Account** und **Games** können unabhängig voneinander existieren, eine **Review** dagegen wird gelöscht, sobald der zugehörige **Account** oder das **Game** gelöscht wird. Die Beziehnungen sind unidirektional aufgebaut. So kennt ein **Game** seine **Reviews**, die **Reviews** deren **Account** und die **Accounts** ihre gespeicherten **Games**. Die Rolle eines **Accounts** als _Redakteur_ wird über ein boolean flag `publisher` gesetzt.
 
 [Nach oben](#start)
 ***
