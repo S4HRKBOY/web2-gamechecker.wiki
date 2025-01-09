@@ -37,14 +37,14 @@ Menschen jeder Altersklasse, die gerne Videospiele spielen und den Überblick be
 | Bezeichner | Name der Anforderung | Kurzbeschreibung | Priorität | Akteure/Rollen |
 | ------ | ------ | ------ | ----- | ------ |
 | A1 | Registrierung | Ein Besucher der Seite soll ein eigenes Nutzerkonto anlegen können | hoch | Nutzer | 
-| A2 | Login | Ein registrierter Anwender soll sich einloggen können | hoch | Nutzer/Redakteur | 
-| A3 | Profil bearbeiten | Ein Anwender soll seine Nutzerdaten bearbeiten können | mittel | Nutzer/Redakteur | 
-| A4 | Profil löschen | Ein Anwender soll sein Nutzerkonto löschen können | mittel | Nutzer/Redakteur | 
-| A5 | Profilseite | Ein Anwender sollte seine Profilinformationen in einer Seite anzeigen können. Diese soll die in Anforderungen A5.1 - A5.4 aufgelisteten Funktionen erfüllen | hoch | Nutzer/Redakteur |
-| A5.1 | Profilinformationen | Ein Anwender soll seine Accountinformationen einsehen können (z.B. Benutzername und E-Mail Adresse) | hoch | Nutzer/Redakteur |
-| A5.2 | Merkliste | Ein Anwender soll seine Merkliste betrachten können | hoch | Nutzer/Redakteur |
-| A5.3 | Spiel von Profil entfernen | Ein Anwender soll in der Profilseite die Spiele von seiner Liste entfernen können | mittel | Nutzer/Redakteur | 
-| A5.4 | Spiele auf der Merkliste genauer betrachten | Anwender sollen durch Klicken auf ein Spiel in der Merkliste die Detailseite betrachten können | niedrig | Nutzer/Redakteur | 
+| A3 | Logout | Ein eingeloggter Anwender soll sich ausloggen können | hoch | Nutzer/Redakteur | 
+| A4 | Profil bearbeiten | Ein Anwender soll seine Nutzerdaten bearbeiten können | mittel | Nutzer/Redakteur | 
+| A5 | Profil löschen | Ein Anwender soll sein Nutzerkonto löschen können | mittel | Nutzer/Redakteur | 
+| A6 | Profilseite | Ein Anwender sollte seine Profilinformationen in einer Seite anzeigen können. Diese soll die in Anforderungen A5.1 - A5.4 aufgelisteten Funktionen erfüllen | hoch | Nutzer/Redakteur |
+| A6.1 | Profilinformationen | Ein Anwender soll seine Accountinformationen einsehen können (z.B. Benutzername und E-Mail Adresse) | hoch | Nutzer/Redakteur |
+| A6.2 | Merkliste | Ein Anwender soll seine Merkliste betrachten können | hoch | Nutzer/Redakteur |
+| A6.3 | Spiel von Profil entfernen | Ein Anwender soll in der Profilseite die Spiele von seiner Liste entfernen können | mittel | Nutzer/Redakteur | 
+| A6.4 | Spiele auf der Merkliste genauer betrachten | Anwender sollen durch Klicken auf ein Spiel in der Merkliste die Detailseite betrachten können | niedrig | Nutzer/Redakteur | 
 | B1 | Spiel einpflegen | Es soll ein Formular existieren, mit dem ein Redakteur ein neues Spiel anlegen kann. | hoch | Redakteur |
 | B2 | Spiel bearbeiten | Redakteure sollen auf der Detailseite einen Button klicken können, um so ein Spiel bearbeiten zu können. | mittel | Redakteur |
 | B3 | Spiel löschen | Wenn ein Spiel bearbeitet wird soll es möglich sein, das Spiel stattdessen zu löschen. | mittel | Redakteur | 
