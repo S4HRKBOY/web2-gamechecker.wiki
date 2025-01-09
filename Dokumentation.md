@@ -27,7 +27,7 @@ Menschen jeder Altersklasse, die gerne Videospiele spielen und den Überblick be
 | Verantwortlicher | Backend | Frontend | 
 | ------ | ------ | ------ |
 | David Czekalla | <ul><li>Such- und Filterfunktionalitäten</li><li>Review</li><ul> | <ul><li>Startseite</li></ul> |
-| Zakaria Bettahar | <ul><li>Account</li><li>Admin</li></ul> | <ul><li>Registrierung</li><li>Login</li><li>Profil</li><li>Profil bearbeiten</li><ul> 
+| Zakaria Bettahar | <ul><li>Account</li></ul> | <ul><li>Registrierung</li><li>Login</li><li>Profil</li><li>Profil bearbeiten</li><ul> 
 | Mareike Chudaska | <ul><li>Game</li></ul> | <ul><li>Detailseite</li><li>Spiel einpflegen/ bearbeiten</li></ul> |
 
 [Nach oben](#start)
