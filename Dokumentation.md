@@ -78,4 +78,6 @@ Die hauptsächlichen Entities der Anwendung sind **Account**, **Game** und **Rev
 
 ![Gametracker-Views](https://github.com/user-attachments/assets/b003bee7-3f4c-46f2-86ca-f3b8ceac086e)
 
+Die Funktionalitäten der Anwendung kann von eingeloggten Benutzern beansprucht werden. Nur die Seiten für Login und Registrierung sind ohne Login verfügbar. Ist ein Account ein Redakteur, ändert sich die Ansichten etwas: Neben einem "Neues Spiel anlegen" Button im Header erhält ein Redakteur einen "Bearbeiten" Button in der Detailseite für ein Spiel, die auf ein Formular zur Bearbeitung navigiert. Die Kommentar-Funktion ist für Redakteure deaktiviert. in der Profilübersicht existiert zudem ein Hinweis auf den Redakteur-Status eines Accounts.
+
 [Nach oben](#start)
