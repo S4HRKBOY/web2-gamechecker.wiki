@@ -76,8 +76,6 @@ Die hauptsächlichen Entities der Anwendung sind **Account**, **Game** und **Rev
 ***
 ## Oberflächenkonzept
 
-![Advanced Webengineering - Rahmen 1](https://github.com/user-attachments/assets/d86c0b58-17a9-4fb8-ad73-7bcebd029d06)
-
-// TODO Bessere Auflösung
+![Gametracker-Views](https://github.com/user-attachments/assets/b003bee7-3f4c-46f2-86ca-f3b8ceac086e)
 
 [Nach oben](#start)
